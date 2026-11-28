@@ -27,6 +27,12 @@
           "reading": "ค (หนัก)",
           "reading_en": "K/kh",
           "ko": "키"
+        },
+        "m": {
+          "cat": "",
+          "reading": "ม",
+          "reading_en": "M",
+          "ko": "미"
         }
       }
     }
