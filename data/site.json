@@ -7,7 +7,17 @@
     "rendering_rules": []
   },
   "settings": {
-    "useDraft": false
+    "useDraft": false,
+    "alphabet": {
+      "items": {
+        "h": {
+          "cat": "",
+          "reading": "ฮ",
+          "reading_en": "h",
+          "ko": "하"
+        }
+      }
+    }
   },
   "font_version": 1
 }
