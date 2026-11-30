@@ -52,7 +52,10 @@
           "reading_en": "r / l",
           "ko": ""
         }
-      }
+      },
+      "hidden": [
+        "v"
+      ]
     }
   },
   "font_version": 1
