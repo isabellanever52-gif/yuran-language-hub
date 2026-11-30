@@ -98,15 +98,51 @@
       ],
       "notes": "คำทั่วไปที่ใช้เรียกประเทศหรือรัฐที่มีความเป็นอิสระ โดยมีดินแดน ประชากร และรัฐบาลเป็นของตนเอง",
       "status": "approved",
-      "modified": "2026-11-26T00:05:11.543Z",
-      "english": "Country / State",
+      "modified": "2026-11-30T23:53:55.022Z",
+      "english": "Country / State / Nation / Homeland / Territory / World",
       "categories": [
         "Geography",
         "Government"
       ],
       "is_public": true,
       "definition_en": "A country or state that possesses its own territory, population, and system of government, and holds the authority to govern itself and conduct relations with other nations.",
-      "subcategory": ""
+      "subcategory": "",
+      "polite_on": false,
+      "polite_forms": {
+        "casual": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "polite": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "formal": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
+      "gender_on": false,
+      "gender_forms": {
+        "male": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "female": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "neutral": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      }
     },
     {
       "id": "e-mvbtmzgkovwp",
