@@ -882,20 +882,58 @@
       "id": "e-mvbugw0cqv50",
       "favorite": false,
       "created": "2026-10-17T03:36:06.924Z",
-      "thai": "3 (สาม)",
-      "yuran": "San",
+      "thai": "3 / สาม",
+      "yuran": "san",
       "romanization": "San",
       "pronunciation_th": "ซัน",
-      "part_of_speech": "Numbers",
+      "part_of_speech": "Noun / Adjective",
       "definition_th": "",
       "examples": [],
       "related": [],
       "notes": "",
-      "status": "draft",
-      "modified": "2026-10-17T03:40:02.644Z",
-      "english": "",
+      "status": "approved",
+      "modified": "2026-12-10T00:07:48.158Z",
+      "english": "3 / three",
       "categories": [],
-      "is_public": false
+      "is_public": true,
+      "definition_en": "",
+      "subcategory": "Determiner",
+      "polite_on": false,
+      "polite_forms": {
+        "casual": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "polite": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "formal": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
+      "gender_on": false,
+      "gender_forms": {
+        "male": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "female": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "neutral": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      }
     },
     {
       "id": "e-mvbuib0fvqfa",
