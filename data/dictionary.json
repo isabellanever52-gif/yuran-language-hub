@@ -1753,6 +1753,63 @@
       ],
       "is_public": true,
       "modified": "2026-11-15T07:29:20.628Z"
+    },
+    {
+      "id": "e-mxiis0o1gp84",
+      "favorite": false,
+      "created": "2026-12-11T05:02:38.689Z",
+      "thai": "ขอบคุณ",
+      "yuran": "gomun",
+      "romanization": "Go-mun",
+      "pronunciation_th": "โกมุน",
+      "part_of_speech": "Interjection",
+      "definition_th": "",
+      "examples": [],
+      "related": [],
+      "notes": "",
+      "status": "approved",
+      "english": "Thank you",
+      "definition_en": "",
+      "subcategory": "",
+      "categories": [],
+      "is_public": true,
+      "polite_on": true,
+      "polite_forms": {
+        "casual": {
+          "yuran": "gomune",
+          "th": "ขอบใจ / ขอบคุณ / ขอบคุณนะ",
+          "rom": "Gomun-ne"
+        },
+        "polite": {
+          "yuran": "gomunse",
+          "th": "ขอบคุณค่ะ / ขอบคุณครับ",
+          "rom": "Gomun-se"
+        },
+        "formal": {
+          "yuran": "gomundan",
+          "th": "ขอบคุณค่ะ / ขอบคุณครับ / ขอบพระคุณ",
+          "rom": "Gomun-dan"
+        }
+      },
+      "gender_on": false,
+      "gender_forms": {
+        "male": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "female": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "neutral": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
+      "modified": "2026-12-11T05:02:38.681Z"
     }
   ]
 }
