@@ -3921,9 +3921,9 @@
     {
       "id": "e-mximbvg98f6l",
       "thai": "ชื่อ",
-      "yuran": "irum",
-      "romanization": "i-rum",
-      "pronunciation_th": "อี-รุม",
+      "yuran": "seGi",
+      "romanization": "Seng-i",
+      "pronunciation_th": "เซง-งิ / เซง-อิ",
       "part_of_speech": "Noun",
       "definition_th": "",
       "examples": [],
@@ -3933,15 +3933,47 @@
       "definition_en": "",
       "subcategory": "Abstract",
       "polite_on": false,
-      "polite_forms": {},
+      "polite_forms": {
+        "casual": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "polite": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "formal": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
       "gender_on": false,
-      "gender_forms": {},
+      "gender_forms": {
+        "male": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "female": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "neutral": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
       "categories": [],
       "is_public": true,
       "status": "approved",
       "favorite": false,
       "created": "2026-12-11T06:42:03.897Z",
-      "modified": "2026-12-11T06:42:03.897Z"
+      "modified": "2026-12-11T09:21:04.005Z"
     },
     {
       "id": "e-mximbvgav3wb",
