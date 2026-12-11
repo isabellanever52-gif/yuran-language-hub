@@ -3764,9 +3764,9 @@
     {
       "id": "e-mximbvg9d1do",
       "thai": "เดือน",
-      "yuran": "Fri",
-      "romanization": "wo-ri",
-      "pronunciation_th": "วอ-รี",
+      "yuran": "w",
+      "romanization": "Yeo",
+      "pronunciation_th": "ยอ",
       "part_of_speech": "Noun",
       "definition_th": "",
       "examples": [],
@@ -3776,15 +3776,47 @@
       "definition_en": "",
       "subcategory": "Time",
       "polite_on": false,
-      "polite_forms": {},
+      "polite_forms": {
+        "casual": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "polite": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "formal": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
       "gender_on": false,
-      "gender_forms": {},
+      "gender_forms": {
+        "male": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "female": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "neutral": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
       "categories": [],
       "is_public": true,
       "status": "approved",
       "favorite": false,
       "created": "2026-12-11T06:42:03.897Z",
-      "modified": "2026-12-11T06:42:03.897Z"
+      "modified": "2026-12-11T09:23:51.597Z"
     },
     {
       "id": "e-mximbvg9gkbk",
