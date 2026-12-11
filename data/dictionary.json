@@ -5110,6 +5110,65 @@
       "favorite": false,
       "created": "2026-12-11T09:16:46.271Z",
       "modified": "2026-12-11T09:16:46.271Z"
+    },
+    {
+      "id": "e-mxiscpx45k39",
+      "favorite": false,
+      "created": "2026-12-11T09:30:41.080Z",
+      "thai": "สีเงิน",
+      "yuran": "sirmi",
+      "romanization": "Sil-mi",
+      "pronunciation_th": "ซีล-มิ",
+      "part_of_speech": "Adjective",
+      "definition_th": "",
+      "examples": [],
+      "related": [],
+      "notes": "",
+      "status": "approved",
+      "english": "Silver",
+      "definition_en": "",
+      "subcategory": "",
+      "categories": [
+        "สี"
+      ],
+      "is_public": true,
+      "polite_on": false,
+      "polite_forms": {
+        "casual": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "polite": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "formal": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
+      "gender_on": false,
+      "gender_forms": {
+        "male": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "female": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "neutral": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
+      "modified": "2026-12-11T09:30:41.076Z"
     }
   ]
 }
