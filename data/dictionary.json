@@ -1566,7 +1566,7 @@
       "id": "e-mxiavz1g9dy1",
       "thai": "50 / ห้าสิบ",
       "yuran": "danjur",
-      "romanization": "dan-jur",
+      "romanization": "dan-jul",
       "pronunciation_th": "ดันจุล",
       "part_of_speech": "Noun / Adjective",
       "definition_th": "",
@@ -1577,15 +1577,47 @@
       "definition_en": "",
       "subcategory": "Determiner",
       "polite_on": false,
-      "polite_forms": {},
+      "polite_forms": {
+        "casual": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "polite": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "formal": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
       "gender_on": false,
-      "gender_forms": {},
+      "gender_forms": {
+        "male": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "female": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "neutral": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
       "categories": [],
-      "is_public": false,
-      "status": "draft",
+      "is_public": true,
+      "status": "approved",
       "favorite": false,
       "created": "2026-12-11T01:21:46.276Z",
-      "modified": "2026-12-11T01:21:46.276Z"
+      "modified": "2026-12-11T02:30:53.280Z"
     },
     {
       "id": "e-mxiavz1guzll",
