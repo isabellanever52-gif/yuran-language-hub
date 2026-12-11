@@ -4017,6 +4017,63 @@
       "favorite": false,
       "created": "2026-12-11T06:42:03.898Z",
       "modified": "2026-12-11T06:42:03.898Z"
+    },
+    {
+      "id": "e-mximxf2lut9r",
+      "favorite": false,
+      "created": "2026-12-11T06:58:49.101Z",
+      "thai": "อาหาร",
+      "yuran": "vmsig",
+      "romanization": "Yum-sig",
+      "pronunciation_th": "ยุมซิก",
+      "part_of_speech": "Noun",
+      "definition_th": "",
+      "examples": [],
+      "related": [],
+      "notes": "",
+      "status": "approved",
+      "english": "Food",
+      "definition_en": "",
+      "subcategory": "Food",
+      "categories": [],
+      "is_public": true,
+      "polite_on": false,
+      "polite_forms": {
+        "casual": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "polite": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "formal": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
+      "gender_on": false,
+      "gender_forms": {
+        "male": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "female": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "neutral": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
+      "modified": "2026-12-11T06:58:49.100Z"
     }
   ]
 }
