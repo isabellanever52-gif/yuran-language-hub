@@ -765,6 +765,63 @@
       "modified": "2026-12-01T04:53:38.799Z"
     },
     {
+      "id": "e-mvbursigltjm",
+      "favorite": false,
+      "created": "2026-10-17T03:44:35.608Z",
+      "thai": "0 / ศูนย์",
+      "yuran": "nor",
+      "romanization": "Nol",
+      "pronunciation_th": "นอล",
+      "part_of_speech": "Noun / Adjective",
+      "definition_th": "",
+      "examples": [],
+      "related": [],
+      "notes": "",
+      "status": "approved",
+      "modified": "2026-12-11T00:23:10.494Z",
+      "english": "0 / zero",
+      "categories": [],
+      "is_public": true,
+      "definition_en": "",
+      "subcategory": "Determiner",
+      "polite_on": false,
+      "polite_forms": {
+        "casual": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "polite": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "formal": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
+      "gender_on": false,
+      "gender_forms": {
+        "male": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "female": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "neutral": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      }
+    },
+    {
       "id": "e-mvbuei1xg2su",
       "favorite": false,
       "created": "2026-10-17T03:34:15.525Z",
@@ -1236,63 +1293,6 @@
       "status": "approved",
       "modified": "2026-12-11T00:20:12.130Z",
       "english": "9 / nine",
-      "categories": [],
-      "is_public": true,
-      "definition_en": "",
-      "subcategory": "Determiner",
-      "polite_on": false,
-      "polite_forms": {
-        "casual": {
-          "yuran": "",
-          "th": "",
-          "rom": ""
-        },
-        "polite": {
-          "yuran": "",
-          "th": "",
-          "rom": ""
-        },
-        "formal": {
-          "yuran": "",
-          "th": "",
-          "rom": ""
-        }
-      },
-      "gender_on": false,
-      "gender_forms": {
-        "male": {
-          "yuran": "",
-          "th": "",
-          "rom": ""
-        },
-        "female": {
-          "yuran": "",
-          "th": "",
-          "rom": ""
-        },
-        "neutral": {
-          "yuran": "",
-          "th": "",
-          "rom": ""
-        }
-      }
-    },
-    {
-      "id": "e-mvbursigltjm",
-      "favorite": false,
-      "created": "2026-10-17T03:44:35.608Z",
-      "thai": "0 / ศูนย์",
-      "yuran": "nor",
-      "romanization": "Nol",
-      "pronunciation_th": "นอล",
-      "part_of_speech": "Noun / Adjective",
-      "definition_th": "",
-      "examples": [],
-      "related": [],
-      "notes": "",
-      "status": "approved",
-      "modified": "2026-12-11T00:23:10.494Z",
-      "english": "0 / zero",
       "categories": [],
       "is_public": true,
       "definition_en": "",
