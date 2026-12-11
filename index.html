@@ -349,9 +349,9 @@ function applyOrder(ot,P){let n=0;const runs=[];let cur=[];
  runs.forEach(run=>{for(let s=0;s+P.k<=run.length;){const win=run.slice(s,s+P.k),tk=win.map(ix=>ot[ix]);
   if(tk.every((t,j)=>!t.u&&t.es&&t.es.some(e=>posOK(P.lhs[j],e.part_of_speech)))){const perm=P.rhs.map(l=>tk[P.lhs.indexOf(l)]);win.forEach((ix,j)=>{ot[ix]=perm[j]});n++;s+=P.k}else s++}});return n}
 function translate(text,d){
- const W=WF(),from=d==='th2yu'?W:'yuran',to=d==='th2yu'?'yuran':W,src=nf(text),en=from==='english',SL=en?src.toLowerCase():src;
+ const W=WF(),from=d==='th2yu'?W:'yuran',to=d==='th2yu'?'yuran':W,src=nf(text),en=from==='english',SL=src.toLowerCase();
  const pool=S.dict.flatMap(e=>[e,...variantsOf(e).map(v=>({...v,english:'',pronunciation_th:'',part_of_speech:e.part_of_speech,status:e.status,_lv:v.lab}))]).filter(e=>e[from]&&e[to]&&(e.status==='approved'||S.settings.useDraft));
- const map=new Map();pool.forEach(e=>{SLs(e[from]).forEach(a=>{const k=en?nf(a).toLowerCase():nf(a);if(!map.has(k))map.set(k,[]);const arr=map.get(k);if(!arr.includes(e))arr.push(e)})});
+ const map=new Map();pool.forEach(e=>{SLs(e[from]).forEach(a=>{const k=nf(a).toLowerCase();if(!map.has(k))map.set(k,[]);const arr=map.get(k);if(!arr.includes(e))arr.push(e)})});
  const keys=[...map.keys()],maxL=keys.reduce((a,k)=>Math.max(a,k.length),0);
  const toks=[];let i=0,unk='';const flush=()=>{if(unk){toks.push({u:1,src:unk});unk=''}};
  while(i<src.length){let hit=null;for(let l=Math.min(maxL,src.length-i);l>0;l--){const s=SL.substr(i,l);if(map.has(s)&&(!en||(!/[a-z0-9]/i.test(SL[i-1]||'')&&!/[a-z0-9]/i.test(SL[i+l]||'')))){hit=[src.substr(i,l),map.get(s)];break}}
