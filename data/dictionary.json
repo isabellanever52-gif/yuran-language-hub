@@ -5169,6 +5169,65 @@
         }
       },
       "modified": "2026-12-11T09:30:41.076Z"
+    },
+    {
+      "id": "e-mxpim9ti66kk",
+      "favorite": false,
+      "created": "2026-12-16T02:32:33.846Z",
+      "emoji": "👾💦",
+      "thai": "ะ้พ่",
+      "yuran": "Fggg",
+      "romanization": "Grvev",
+      "pronunciation_th": "",
+      "part_of_speech": "",
+      "definition_th": "",
+      "examples": [],
+      "related": [],
+      "notes": "",
+      "status": "draft",
+      "english": "",
+      "definition_en": "",
+      "subcategory": "",
+      "categories": [],
+      "is_public": false,
+      "polite_on": false,
+      "polite_forms": {
+        "casual": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "polite": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "formal": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
+      "gender_on": false,
+      "gender_forms": {
+        "male": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "female": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        },
+        "neutral": {
+          "yuran": "",
+          "th": "",
+          "rom": ""
+        }
+      },
+      "modified": "2026-12-16T02:32:33.835Z",
+      "kind": "sentence"
     }
   ]
 }
